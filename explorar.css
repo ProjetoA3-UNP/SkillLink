@@ -1,0 +1,312 @@
+
+
+/* =========================
+   RESET + VARIÁVEIS
+========================= */
+:root {
+    --primary: #3b82f6;
+    --secondary: #7c3aed;
+    --bg-dark: #020617;
+    --bg-gradient: #0f172a;
+
+    --text-main: #ffffff;
+    --text-muted: rgba(255,255,255,0.7);
+
+    --card-bg: rgba(30,41,59,0.6);
+    --border: rgba(255,255,255,0.08);
+
+    --blur: blur(12px);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--text-main);
+    min-height: 100vh;
+
+    background:
+        radial-gradient(circle at 15% 20%, rgba(59,130,246,0.20), transparent 35%),
+        radial-gradient(circle at 85% 80%, rgba(124,58,237,0.20), transparent 35%),
+        linear-gradient(135deg, var(--bg-gradient), var(--bg-dark));
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+
+    background: rgba(2,6,23,0.85);
+    backdrop-filter: blur(10px);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 20px;
+    z-index: 1000;
+}
+
+.logo-container img {
+    width: 110px;
+}
+
+/* =========================
+   SEARCH
+========================= */
+.search-box {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.search-box input {
+    width: 400px;
+    max-width: 90%;
+
+    padding: 10px 15px;
+    border-radius: 20px;
+
+    border: 1px solid var(--border);
+    background: rgba(255,255,255,0.05);
+
+    color: white;
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.search-box input:focus {
+    border: 1px solid var(--primary);
+    box-shadow: 0 0 10px rgba(59,130,246,0.4);
+}
+
+/* =========================
+   MENU DIREITO
+========================= */
+.menu-toggle {
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1200;
+}
+
+#menu-direito {
+    position: fixed;
+    top: 70px;
+    right: 0;
+
+    width: 260px;
+    height: calc(100% - 70px);
+
+    background: #020617;
+    padding: 20px;
+
+    transform: translateX(100%);
+    transition: 0.3s;
+
+    z-index: 1100;
+}
+
+#menu-direito.active {
+    transform: translateX(0);
+}
+
+#menu-direito h3 {
+    margin-top: 15px;
+    font-size: 14px;
+    opacity: 0.6;
+}
+
+#menu-direito a {
+    display: block;
+    margin: 8px 0;
+    padding: 10px;
+
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+#menu-direito a:hover {
+    background: #1e293b;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.sidebar {
+    position: fixed;
+    top: 70px;
+    left: 0;
+
+    width: 180px;
+    height: calc(100% - 70px);
+
+    padding: 20px;
+}
+
+.sidebar a {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    color: white;
+}
+
+/* =========================
+   CONTEÚDO
+========================= */
+.conteudo {
+    margin-left: 200px;
+    padding: 100px 40px 40px;
+}
+
+/* =========================
+   HEADER
+========================= */
+.explore-header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.explore-header p {
+    color: var(--text-muted);
+}
+
+/* =========================
+   FILTROS
+========================= */
+.filtros {
+    margin-top: 30px;
+}
+
+.filtros-box {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+
+.filtros select {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+}
+
+.filtros select option {
+    color: white;
+    background: #020617d5;
+}
+
+.filtros button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+
+    cursor: pointer;
+}
+
+/* =========================
+   CARDS
+========================= */
+.cards-container {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card-usuario {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 12px;
+
+    backdrop-filter: var(--blur);
+
+    transition: 0.3s;
+}
+
+.card-usuario:hover {
+    transform: translateY(-5px);
+}
+
+.card-usuario p {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+/* =========================
+   TAGS
+========================= */
+.tags {
+    margin-top: 10px;
+}
+
+.tags span {
+    display: inline-block;
+    background: #c7c7f5;
+    color: #1e1b4b;
+
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+
+    margin: 2px;
+}
+
+/* =========================
+   BOTÃO
+========================= */
+.card-usuario button {
+    margin-top: 10px;
+    padding: 8px 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card-usuario button:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+@media (max-width: 800px) {
+    .sidebar {
+        display: none;
+    }
+
+    .conteudo {
+        margin-left: 0;
+        padding: 100px 20px;
+    }
+}
+
+
+

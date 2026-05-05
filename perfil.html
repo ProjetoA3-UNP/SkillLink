@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="perfil.css">
+</head>
+<body>
+
+    <div id="mensagem-sucesso" class="mensagem-sucesso">
+        Perfil salvo com sucesso!
+    </div>
+
+    <div class="perfil-container">
+
+        <!-- TOPO -->
+        <div class="perfil-topo">
+            <button class="btn-voltar" onclick="voltar()">
+                 Voltar
+            </button>
+
+            <span class="titulo-topo">Perfil</span>
+
+            <button class="btn-acao" onclick="salvarPerfil()">
+                Salvar
+            </button>
+        </div>
+
+        <h1>Mostre no que você é bom</h1>
+
+        <p class="intro">
+            Agora é o momento de completar seu perfil com suas principais habilidades.
+            Assim, você aumentará as suas chances de ser encontrado para projetos, colaborações e novas oportunidades.
+        </p>
+
+        <!-- NOME -->
+        <div class="campo">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Ex: João Silva">
+        </div>
+
+        <!-- SOBRE -->
+        <div class="campo">
+            <label for="sobre">Sobre você</label>
+            <textarea id="sobre" placeholder="Fale brevemente sobre você, seus interesses ou objetivos..."></textarea>
+        </div>
+
+        <!-- HABILIDADES -->
+        <h2>Suas Habilidades:</h2>
+
+        <div id="lista-habilidades" class="tags-container"></div>
+
+        <!-- ADICIONAR NOVA -->
+        <div class="campo">
+            <label for="nova-habilidade">Adicionar nova habilidade:</label>
+            <div class="add-area">
+                <input type="text" id="nova-habilidade" placeholder="Ex: React, UI Design...">
+                <button onclick="adicionarHabilidade()">+ ADD</button>
+            </div>
+        </div>
+
+        <!-- RESULTADO + BOTÃO -->
+        <div class="resultado-box">
+            <div class="resultado-topo">
+                <h3>Prévia do perfil</h3>
+
+                <!-- ✅ BOTÃO ADICIONADO -->
+                <button class="btn-preview" onclick="mostrarPreview()">
+                    Visualizar
+                </button>
+            </div>
+
+            <p id="resultado"></p>
+        </div>
+
+    </div>
+
+    <script src="perfil.js"></script>
+
+</body>
+</html>

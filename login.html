@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SkillLink</title>
+
+    <link rel="stylesheet" href="criarconta.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LADO ESQUERDO -->
+    <div class="left">
+        <img src="skillLink.png" alt="SkillLink Logo" class="logo">
+
+        <h2>Bem-vindo de volta!</h2>
+        <p>Ainda não possui uma Conta?</p>
+
+        <button class="btn-secondary" onclick="window.location.href='criarconta.html'">Crie aqui!</button>
+    </div>
+
+    <!-- LADO DIREITO -->
+    <div class="right">
+        <div class="form-box">
+
+            <h2>Entrar</h2>
+
+            <form id="formLogin">
+
+                <input 
+                    type="email" 
+                    id="email" 
+                    placeholder="Seu email @ulife.com.br"
+                    required
+                >
+
+                <input 
+                    type="password" 
+                    id="password"
+                    placeholder="Sua senha"
+                    required
+                >
+
+                <button type="submit">Entrar</button>
+
+            </form>
+
+        </div>
+    </div>
+
+</div>
+
+
+
+<div id="mensagem-sucesso" class="mensagem-sucesso">
+    <div class="mensagem-box">
+        <span>✅ Login realizado com sucesso!</span>
+    </div>
+</div>
+
+<script src="login.js"></script>
+
+</body>
+</html>

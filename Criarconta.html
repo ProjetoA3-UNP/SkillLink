@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta</title>
+
+    <link rel="stylesheet" href="criarconta.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LADO ESQUERDO -->
+        <div class="left">
+            <img src="skillLink.png" alt="SkillLink Logo" class="logo">
+
+            <h2>Bem-vindo!</h2>
+            <p>Conecte talentos, crie projetos e evolua com o SkillLink.</p>
+
+            <button class="btn-secondary" onclick="window.location.href='login.html'">Já tenho conta</button>
+        </div>
+
+        <!-- LADO DIREITO -->
+        <div class="right">
+            <div class="form-box">
+
+                <h2>Criar Conta</h2>
+
+                <form id="formCadastro">
+
+                    <input type="text" id="nome" placeholder="Nome completo" required>
+
+                    <select id="curso" required>
+                        <option value="">Selecione seu curso</option>
+                        <option>Ciência da Computação</option>
+                        <option>Análise e Desenvolvimento de Sistemas</option>
+                        <option>Sistemas de Informação</option>
+                        <option>Engenharia de Software</option>
+                        <option>Redes de Computadores</option>
+                        <option>Tecnologia da Informação</option>
+                    </select>
+
+                    <input 
+                        type="email" 
+                        id="email" 
+                        placeholder="NúmeroDoRA@ulife.com.br"
+                        required
+                        pattern="^[a-zA-Z0-9._%+-]+@ulife\.com\.br$"
+                    >
+
+                    <input 
+                        type="password" 
+                        id="password"
+                        placeholder="Criar senha"
+                        required
+                        title="Mínimo 8 caracteres, com letra maiúscula, minúscula, número e símbolo"
+                    >
+
+                    <input 
+                        type="password" 
+                        id="confirm-password"
+                        placeholder="Confirmar senha"
+                        required
+                    >
+
+                    <button type="submit">Criar Conta</button>
+
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div id="mensagem-sucesso" class="mensagem-sucesso">
+        <div class="mensagem-box">
+            <span>✅ Login realizado com sucesso!</span>
+        </div>
+    </div>
+
+<script src="criarconta.js"></script>
+
+
+</body>
+</html>

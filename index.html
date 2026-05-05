@@ -1,13 +1,135 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="pt-br">
 <head>
-  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
-  <title>SkillLink</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillLink</title>
+
+    <link rel="stylesheet" href="skillLink.css">
 </head>
+
 <body>
-  <h1>
-    ESTAMOS EM MANUTENÇÃO!
-  </h1>
+
+    <!-- NAVBAR -->
+<header class="navbar">
+
+    <a href="index.html" class="logo-link">
+        <img src="skillLink.png" alt="SkillLink Logo" class="logo">
+    </a>
+
+    <!-- LADO DIREITO -->
+    <div class="nav-controls">
+
+        <!-- BOTÃO TEMA (FORA DO MENU) -->
+        <button id="toggleTheme" class="theme-btn">
+            <span id="themeIcon">&#9728;</span>
+        </button>
+
+        <!-- MENU -->
+        <div class="menu-toggle" id="menuToggle">
+            ☰
+        </div>
+
+    </div>
+
+    <!-- MENU -->
+    <nav id="navMenu">
+        <a href="home.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="perfil.html">Perfil</a>
+
+        <div class="nav-right">
+            <a href="login.html" class="btn-login">Login</a>
+            <a href="Criarconta.html" class="btn-register">Criar Conta</a>
+        </div>
+    </nav>
+
+</header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>
+                Conectando <span>talentos</span>, criando oportunidades
+            </h1>
+
+            <p>
+                Encontre pessoas, forme equipes e desenvolva projetos reais
+                enquanto constrói seu futuro profissional de forma prática.
+            </p>
+
+            <!-- BENEFÍCIOS -->
+            <div class="hero-benefits">
+                <p>✔ Encontre talentos rapidamente</p>
+                <p>✔ Crie projetos colaborativos</p>
+                <p>✔ Evolua com experiência prática</p>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="Criarconta.html" class="btn-primary">Começar Agora</a>
+                <a href="explorar.html" class="btn-secondary">Explorar</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="skillLink.png" alt="Logo SkillLink">
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about">
+        <h2>Por que usar o SkillLink?</h2>
+
+        <div class="features">
+
+            <div class="feature">
+                <h3>&#128187;Conexão Inteligente</h3>
+                <p>
+                    Encontre pessoas com habilidades que complementam as suas
+                    e forme equipes completas.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>&#128193;Projetos Reais</h3>
+                <p>
+                    Trabalhe em projetos colaborativos e adquira experiência prática.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>&#128100;Crescimento Profissional</h3>
+                <p>
+                    Construa seu portfólio, evolua suas habilidades e aumente suas oportunidades.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <h2>Seu próximo projeto começa aqui</h2>
+
+        <p>
+            Descubra talentos, participe de projetos e evolua na prática
+            com pessoas que têm os mesmos objetivos que você.
+        </p>
+
+        <div class="cta-buttons">
+            <a href="explorar.html" class="btn-main">Explorar talentos</a>
+            <a href="login.html" class="btn-outline">Entrar na plataforma</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 SkillLink - Conectando Talentos</p>
+    </footer>
+
+    <script src="theme.js"></script>
+
 </body>
 </html>

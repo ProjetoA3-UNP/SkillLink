@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorar - SkillLink</title>
+
+    <link rel="stylesheet" href="explorar.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        
+        <div class ="logo-container">
+            <img src="skillLink.png" alt="logo">
+        </div>
+
+        <!--BARRA DE BUSCA-->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Buscar por habilidade...">
+        </div>
+
+<!--PESQUISAR MELHOR SOBRE: searchInput-->
+
+        <!--MENU-->
+        <div class="menu-toggle" onclick="toggleMenu()">
+        &#9776;
+        </div>
+        
+    </header>
+
+        <!--MENU ESQUERDO-->
+    <aside class="sidebar">
+        <a href="index.html">Início</a>
+        <a href="#">Projetos Públicos</a>
+        <a href="#">Comunidade</a>
+    </aside>
+    
+    <!-- Menu Principal - CONTEÚDO -->
+    <main class="conteudo">
+   
+        <!--TÍTULO-->
+        <section class="explore-header">
+            <h1>Explorar talentos</h1>
+            <p>Encontre pessoas com habilidades complementares para seus projetos.</p>
+        </section>
+    
+        <!--FILTROS-->
+        <section class="filtros">
+            <h3>Filtrar por</h3>
+
+            <div class="filtros-box">
+                <select id="filtroArea">
+                    <option value="">Área</option>
+                    <option value="frontend">Front-end</option>
+                    <option value="backend">Back-end</option>
+                    <option value="design">Design</option>
+                </select>
+
+                <select id="filtroNivel">
+                    <option value="">Nível</option>
+                    <option value="iniciante">Iniciante</option>
+                    <option value="intermediario">Intermediário</option>
+                    <option value="avancado">Avançado</option>
+                </select>
+
+                <button onclick="aplicarFiltros()">Aplicar filtros</button>
+            </div>
+        </section>
+
+        <!-- RESULTADOS -->
+        <section class="resultados">
+
+            <h3>Resultados</h3>
+
+            <div class="cards-container" id="cardsContainer">
+
+                <!-- USUÁRIOS DE TESTE (PODE APAGAR DEPOIS) -->
+
+            </div>
+
+        </section>
+
+    </main>         
+
+    <!--COLOCAR OS LINKS DEPOIS-->
+    <nav id="menu-direito">
+        <h3>Meu Perfil</h3>
+        <a href="#">Meus Dados</a>
+        <a href="#">Minhas Habilidades</a>
+
+        <h3>Atividade</h3>
+        <a href="#">Meus Projetos</a>
+        <a href="#">Minhas Conexões</a>
+        <a href="#">Convites</a>
+
+        <h3>Configurações</h3>
+        <a href="#">Preferências</a>
+        <a href="#">Privacidade</a>
+        <a href="#">Notificações</a>
+
+        <hr>
+
+        <button onclick="logout()">Encerrar sessão</button>
+    </nav>
+
+    <script src="explorar.js"></script>
+
+</body>
+</html>

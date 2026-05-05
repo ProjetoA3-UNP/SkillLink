@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - SkillLink</title>
+
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo-container">
+        <a href="index.html" class="logo-link">
+            <img src="skillLink.png" alt="SkillLink Logo" class="logo">
+        </a>
+    </div>
+
+    <!-- CONTROLES -->
+    <div style="display:flex; align-items:center; gap:10px;">
+
+        <!-- BOTÃO TEMA (MESMO DO INDEX) -->
+        <button id="toggleTheme" class="theme-btn">
+            <span id="themeIcon">&#9728;</span>
+        </button>
+
+        <!-- BOTÃO MENU -->
+        <div class="menu-toggle" onclick="toggleMenu()" id="menuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </div>
+
+    <!-- MENU -->
+    <nav id="menu">
+        <a href="index.html">Início</a>
+        <a href="perfil.html">Perfil</a>
+        <a href="#">Projetos</a>
+    </nav>
+
+</header>
+
+<div id="overlay" onclick="toggleMenu()"></div>
+
+<section class="home">
+    <h1>Bem-vindo de volta 👋</h1>
+    <p>Continue evoluindo e criando projetos reais.</p>
+</section>
+
+<section class="main-grid">
+
+    <div class="main-card">
+        <h3>👤 Seu Perfil</h3>
+        <p>Mantenha suas habilidades atualizadas.</p>
+        <a href="perfil.html" class="btn-card">Acessar perfil</a>
+    </div>
+
+    <div class="main-card highlight">
+        <h3>🚀 Criar Projeto</h3>
+        <p>Comece algo novo e conecte pessoas.</p>
+        <button>Criar agora</button>
+    </div>
+
+    <div class="main-card">
+        <h3>🔎 Explorar Pessoas</h3>
+        <p>Descubra talentos para colaborar.</p>
+        <a href="explorar.html" class="btn-card">Explorar</a>
+    </div>
+
+</section>
+
+<section class="recent">
+    <h2>Projetos recentes</h2>
+
+    <div class="project">
+        <div>
+            <h4>App de Estudos</h4>
+            <p>Front-end necessário</p>
+        </div>
+        <span>Aberto</span>
+    </div>
+
+    <div class="project">
+        <div>
+            <h4>Site de Portfólio</h4>
+            <p>Designer necessário</p>
+        </div>
+        <span>Aberto</span>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 SkillLink</p>
+</footer>
+
+<script src="home.js"></script>
+
+</body>
+</html>
